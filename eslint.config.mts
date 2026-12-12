@@ -2,7 +2,7 @@ import obsidianmd from 'eslint-plugin-obsidianmd';
 import globals from 'globals';
 import { globalIgnores, defineConfig } from 'eslint/config';
 
-// Layers (~/Projects/obsidian-plugin-standard.md): each imports only from those below it.
+// Layers (docs/plugin-standard.md): each imports only from those below it.
 // main.ts → commands/ → ui/ → vault/ → core/ + settings.ts
 const below = (layer: string, why: string) => ({ group: [`**/${layer}`, `**/${layer}/**`], message: why });
 

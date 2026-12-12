@@ -1,7 +1,7 @@
 # API patterns
 
 The calls the sample plugin shows, and where each goes under the plugin standard
-(`main.ts → commands/ → ui/ → vault/ → core/`). Anything registered through `this.register*`,
+([plugin-standard.md](../plugin-standard.md): `main.ts → commands/ → ui/ → vault/ → core/`). Anything registered through `this.register*`,
 `addCommand`, `addRibbonIcon`, `addStatusBarItem` or `registerView` is removed when the plugin
 unloads; anything else must be cleaned up in `onunload()`.
 

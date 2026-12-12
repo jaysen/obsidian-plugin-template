@@ -15,7 +15,7 @@ Fix dev-tooling findings by normal upgrades, never `overrides` or `npm audit fix
 
 ## Code
 
-- Layout and layers: `~/Projects/obsidian-plugin-standard.md`; this project's code layout table is in `docs/naming.md`.
+- Layout and layers: `docs/plugin-standard.md`; this project's code layout table is in `docs/naming.md`.
   `main.ts → commands/ → ui/ → vault/ → core/ + settings.ts`, enforced by lint. Don't loosen a lint rule to fit code:
   move the code.
 - `strict` TypeScript, `async/await`. Imports end in `.ts`. Keep `main.ts` to lifecycle; commands in `src/commands/index.ts`.

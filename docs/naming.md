@@ -20,7 +20,7 @@
 
 ## Code layout
 
-Laid out by `~/Projects/obsidian-plugin-standard.md`: `main.ts → commands/ → ui/ → vault/ →
+Laid out by [plugin-standard.md](plugin-standard.md): `main.ts → commands/ → ui/ → vault/ →
 core/ + settings.ts`, each importing only from layers below it, enforced by lint. A file in
 `vault/` is named after its pair in `core/`. Each feature file in [features/](features/) names
 its modules. Tests are in `tests/<module>.test.ts`.

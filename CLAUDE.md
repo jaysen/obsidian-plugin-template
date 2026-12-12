@@ -1,4 +1,4 @@
-@~/Projects/obsidian-plugin-standard.md
+@docs/plugin-standard.md
 @AGENTS.md
 
 ## Differences from the standard
