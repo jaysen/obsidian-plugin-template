@@ -1,0 +1,9 @@
+{
+	"id": "template-plugin",
+	"name": "Template Plugin",
+	"version": "0.1.0",
+	"minAppVersion": "1.14.4",
+	"description": "Template plugin description.",
+	"author": "Jaysen Naidoo",
+	"isDesktopOnly": false
+}

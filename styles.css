@@ -1,0 +1,5 @@
+/* Styles for Template Plugin. Scope every rule under a class prefixed with the plugin id. */
+
+.template-plugin-word-count {
+	font-size: var(--font-ui-large);
+}
