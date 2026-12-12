@@ -3,7 +3,7 @@
 
 Start every plugin here. It follows `~/Projects/obsidian-plugin-standard.md` (layers enforced by lint), has
 agent instructions (`AGENTS.md`, `CLAUDE.md`) and the docs layout (`docs/intent.md`, `naming.md`, `features/`,
-`plans/`), and one example feature, **word count**, that crosses every layer with tests.
+`plans/`), general Obsidian reference in `docs/obsidian/`, and one example feature, **word count**, that crosses every layer with tests.
 
 ## Start a new plugin
 

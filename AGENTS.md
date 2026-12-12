@@ -2,6 +2,7 @@
 
 TypeScript, bundled by esbuild to `main.js` (entry `src/main.ts`). npm only.
 Docs: start at `docs/README.md`; read only the feature file the task touches.
+Obsidian API, mobile, release and troubleshooting: `docs/obsidian/` (general, not about this plugin).
 
 ## Commands
 
@@ -29,6 +30,9 @@ Fix dev-tooling findings by normal upgrades, never `overrides` or `npm audit fix
 - CSS classes are prefixed with the plugin id. Use Obsidian's CSS variables, not fixed colours.
 
 ## Docs
+
+`docs/obsidian/` is general reference, the same in every plugin: change it only to correct it. The rest of `docs/`
+is about this plugin:
 
 Docs say what is, in the present tense; git has the history. Use the words in `docs/naming.md`, **bold** for UI labels,
 backticks for code, relative links. Update the doc in the same commit as the code it describes.
@@ -70,6 +74,7 @@ backticks for code, relative links. Update the doc in the same commit as the cod
 
 ## Release
 
+- Steps, manifest fields and submitting to **Community plugins**: `docs/obsidian/release.md`.
 - `manifest.json`: `id` never changes after release; keep `minAppVersion` accurate; SemVer `version`, mirrored in
   `versions.json` (`npm version patch|minor|major` does both).
 - GitHub release tag equals `version`, no leading `v`; attach `main.js`, `manifest.json`, `styles.css`.

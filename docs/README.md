@@ -8,6 +8,7 @@ Read only what the task needs.
 | [naming.md](naming.md) | Vocabulary, frozen ids, where the code lives |
 | [features/](features/) | What each feature does: the reference. One file per feature |
 | [plans/](plans/) | What's planned and not built: none now. A plan goes once built |
+| [obsidian/](obsidian/README.md) | Obsidian in general: API patterns, mobile, release, troubleshooting, links |
 
 Features:
 
